@@ -1,4 +1,4 @@
-So much stuff out there for data scientists to publish their projects on www. I am not talking about research and code that goes into esteemed journals or even more down to earth github. But rather easy to digest and portfolio websites and blogs.
+So much stuff out there for data scientists to publish their projects on the web. I am not talking about research and code that goes into esteemed journals or even more down to earth github. But rather easy to digest and portfolio websites and blogs.
 
 Every other year something new seems to be the buzz. First, I read about word press vs. github pages... [this one](http://perfectionkills.com/moving-from-wordpress-to-github-pages/) was written in 2014 by kangax. Now I feel so silly writing this in a repository!
 
